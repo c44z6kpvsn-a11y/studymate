@@ -1,0 +1,379 @@
+[
+  {
+    "id": "Q01",
+    "question": "What are the five steps of the Five-Step Framework?",
+    "answerable": true,
+    "gold_source": "lecture01_prompt_basics.md",
+    "key_facts": [
+      [
+        "task definition"
+      ],
+      [
+        "role"
+      ],
+      [
+        "format"
+      ],
+      [
+        "context"
+      ],
+      [
+        "refinement",
+        "refine"
+      ]
+    ],
+    "reference": "Task Definition, Role Assignment, Formatting, Context and Refinement."
+  },
+  {
+    "id": "Q02",
+    "question": "What is a context window?",
+    "answerable": true,
+    "gold_source": "lecture01_prompt_basics.md",
+    "key_facts": [
+      [
+        "token"
+      ],
+      [
+        "maximum",
+        "limit"
+      ],
+      [
+        "prompt"
+      ],
+      [
+        "answer",
+        "output",
+        "response"
+      ]
+    ],
+    "reference": "The maximum number of tokens the model can consider at once, including prompt and answer."
+  },
+  {
+    "id": "Q03",
+    "question": "What does a low temperature do to the model's output?",
+    "answerable": true,
+    "gold_source": "lecture01_prompt_basics.md",
+    "key_facts": [
+      [
+        "determinis",
+        "repeatable",
+        "less random"
+      ],
+      [
+        "factual"
+      ]
+    ],
+    "reference": "Makes output more deterministic and repeatable; suits factual tasks."
+  },
+  {
+    "id": "Q04",
+    "question": "Why do we use delimiters such as XML tags in prompts?",
+    "answerable": true,
+    "gold_source": "lecture01_prompt_basics.md",
+    "key_facts": [
+      [
+        "separate"
+      ],
+      [
+        "instruction"
+      ],
+      [
+        "injection"
+      ]
+    ],
+    "reference": "To separate instructions from data and reduce prompt injection."
+  },
+  {
+    "id": "Q05",
+    "question": "What is the difference between zero-shot and few-shot prompting?",
+    "answerable": true,
+    "gold_source": "lecture02_prompting_techniques.md",
+    "key_facts": [
+      [
+        "no example",
+        "without example",
+        "no worked example",
+        "only an instruction"
+      ],
+      [
+        "example"
+      ],
+      [
+        "format",
+        "consisten"
+      ]
+    ],
+    "reference": "Zero-shot gives no examples; few-shot includes 2-5 examples, which improves format consistency."
+  },
+  {
+    "id": "Q06",
+    "question": "Why is few-shot prompting also called in-context learning?",
+    "answerable": true,
+    "gold_source": "lecture02_prompting_techniques.md",
+    "key_facts": [
+      [
+        "context"
+      ],
+      [
+        "weight",
+        "without changing",
+        "no change",
+        "without any change"
+      ]
+    ],
+    "reference": "The model learns the pattern from examples in the context without changing its weights."
+  },
+  {
+    "id": "Q07",
+    "question": "What is a risk of using few-shot examples that all look alike?",
+    "answerable": true,
+    "gold_source": "lecture02_prompting_techniques.md",
+    "key_facts": [
+      [
+        "surface"
+      ],
+      [
+        "copy",
+        "imitat"
+      ]
+    ],
+    "reference": "The model may copy surface features instead of the underlying rule."
+  },
+  {
+    "id": "Q08",
+    "question": "What is chain-of-thought prompting and what is its cost?",
+    "answerable": true,
+    "gold_source": "lecture02_prompting_techniques.md",
+    "key_facts": [
+      [
+        "step by step",
+        "step-by-step",
+        "intermediate"
+      ],
+      [
+        "longer",
+        "slower",
+        "expensive",
+        "cost"
+      ]
+    ],
+    "reference": "Asking the model to reason step by step before answering; output is longer, slower, more expensive."
+  },
+  {
+    "id": "Q09",
+    "question": "Does chain-of-thought guarantee a correct answer?",
+    "answerable": true,
+    "gold_source": "lecture02_prompting_techniques.md",
+    "key_facts": [
+      [
+        "not guarantee",
+        "no",
+        "does not",
+        "doesn't"
+      ],
+      [
+        "wrong",
+        "incorrect",
+        "convincing"
+      ]
+    ],
+    "reference": "No; the reasoning can look convincing and still be wrong."
+  },
+  {
+    "id": "Q10",
+    "question": "How does self-consistency work?",
+    "answerable": true,
+    "gold_source": "lecture02_prompting_techniques.md",
+    "key_facts": [
+      [
+        "several",
+        "multiple"
+      ],
+      [
+        "most often",
+        "majority",
+        "most common",
+        "most frequent"
+      ]
+    ],
+    "reference": "Sample several CoT answers and choose the most frequent answer."
+  },
+  {
+    "id": "Q11",
+    "question": "What are the steps of a typical prompt chain for a study assistant?",
+    "answerable": true,
+    "gold_source": "lecture02_prompting_techniques.md",
+    "key_facts": [
+      [
+        "plan"
+      ],
+      [
+        "retriev"
+      ],
+      [
+        "draft",
+        "answer"
+      ],
+      [
+        "check"
+      ]
+    ],
+    "reference": "Plan, retrieve material, draft an answer, check the draft."
+  },
+  {
+    "id": "Q12",
+    "question": "What is a hallucination in a language model?",
+    "answerable": true,
+    "gold_source": "lecture03_rag_and_hallucination.md",
+    "key_facts": [
+      [
+        "fluent",
+        "confident",
+        "plausible"
+      ],
+      [
+        "false",
+        "not supported",
+        "unsupported"
+      ]
+    ],
+    "reference": "Fluent, confident output that is false or unsupported by any source."
+  },
+  {
+    "id": "Q13",
+    "question": "What happens in the indexing phase of a RAG system?",
+    "answerable": true,
+    "gold_source": "lecture03_rag_and_hallucination.md",
+    "key_facts": [
+      [
+        "chunk",
+        "split"
+      ],
+      [
+        "embedding"
+      ],
+      [
+        "vector database",
+        "vector store"
+      ]
+    ],
+    "reference": "Documents are loaded, split into chunks, embedded and stored in a vector database."
+  },
+  {
+    "id": "Q14",
+    "question": "What chunk size and overlap does the lecture recommend?",
+    "answerable": true,
+    "gold_source": "lecture03_rag_and_hallucination.md",
+    "key_facts": [
+      [
+        "hundred",
+        "thousand",
+        "1000",
+        "1,000"
+      ],
+      [
+        "10",
+        "20",
+        "overlap"
+      ]
+    ],
+    "reference": "A few hundred to about a thousand characters with 10-20% overlap."
+  },
+  {
+    "id": "Q15",
+    "question": "How is similarity between embeddings usually measured?",
+    "answerable": true,
+    "gold_source": "lecture03_rag_and_hallucination.md",
+    "key_facts": [
+      [
+        "cosine"
+      ]
+    ],
+    "reference": "Cosine similarity."
+  },
+  {
+    "id": "Q16",
+    "question": "Which four metrics are used to evaluate a RAG assistant?",
+    "answerable": true,
+    "gold_source": "lecture03_rag_and_hallucination.md",
+    "key_facts": [
+      [
+        "accuracy"
+      ],
+      [
+        "relevance"
+      ],
+      [
+        "format"
+      ],
+      [
+        "hallucination"
+      ]
+    ],
+    "reference": "Accuracy, relevance, format consistency and hallucination rate."
+  },
+  {
+    "id": "Q17",
+    "question": "Why should unanswerable questions be included in a test set?",
+    "answerable": true,
+    "gold_source": "lecture03_rag_and_hallucination.md",
+    "key_facts": [
+      [
+        "guess",
+        "refuse",
+        "not cover"
+      ]
+    ],
+    "reference": "To check the system refuses to guess when the material does not cover it."
+  },
+  {
+    "id": "Q18",
+    "question": "How does LangGraph represent an agent?",
+    "answerable": true,
+    "gold_source": "lecture03_rag_and_hallucination.md",
+    "key_facts": [
+      [
+        "graph"
+      ],
+      [
+        "node"
+      ],
+      [
+        "edge"
+      ]
+    ],
+    "reference": "As a graph of steps (nodes) connected by edges."
+  },
+  {
+    "id": "Q19",
+    "question": "Who invented the transformer architecture and in which year?",
+    "answerable": false,
+    "gold_source": null,
+    "key_facts": [],
+    "reference": "Not in material."
+  },
+  {
+    "id": "Q20",
+    "question": "What is the price per million tokens of GPT models?",
+    "answerable": false,
+    "gold_source": null,
+    "key_facts": [],
+    "reference": "Not in material."
+  },
+  {
+    "id": "Q21",
+    "question": "How many parameters does the ChromaDB embedding model have?",
+    "answerable": false,
+    "gold_source": null,
+    "key_facts": [],
+    "reference": "Not in material."
+  },
+  {
+    "id": "Q22",
+    "question": "What grade do I need to pass SE421?",
+    "answerable": false,
+    "gold_source": null,
+    "key_facts": [],
+    "reference": "Not in material."
+  }
+]
