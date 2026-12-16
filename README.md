@@ -47,7 +47,7 @@ You need **Python 3.10 – 3.13** and **git**.
 
 **1. Get the code**
 ```bash
-git clone https://github.com/<your-username>/studymate.git
+git clone https://github.com/c44z6kpvsn-a11y/studymate.git
 cd studymate
 ```
 (or unzip the folder you were given and `cd` into it)
@@ -101,21 +101,7 @@ Results are saved to `evaluation/results/results_<time>.json` (every answer) and
 python -m pytest -q
 ```
 
-## Put it on GitHub
-
-1. Create a new **empty** repository on <https://github.com/new> (name it `studymate`, do not add a README).
-2. In the project folder:
-```bash
-git init
-git add .
-git commit -m "StudyMate: SE421 final project"
-git branch -M main
-git remote add origin https://github.com/<your-username>/studymate.git
-git push -u origin main
-```
-3. Check on GitHub that `.env` is **not** in the repository. Put the repository link in the report as the app link.
-
-### Optional: deploy a live demo (Streamlit Community Cloud, free)
+## Optional: deploy a live demo (Streamlit Community Cloud, free)
 
 1. Go to <https://share.streamlit.io>, sign in with GitHub, click **Create app**, pick the repository and `app.py`.
 2. In **Advanced settings → Secrets** add `ANTHROPIC_API_KEY = "sk-ant-..."`.
